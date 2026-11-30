@@ -1,0 +1,2 @@
+# Paths are relative to this file. Download the CSVs separately.
+../data/data_Q1_2025
